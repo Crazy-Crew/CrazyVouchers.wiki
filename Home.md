@@ -1,4 +1,4 @@
-# Welcome to the Vouchers Wiki!
+# Welcome to the CrazyVouchers Wiki!
 Use the sidebar to the right to find the topic you're looking for!
 
 ## Discord Support
@@ -9,12 +9,12 @@ We have a great community discord that has staff willing to help you and figure 
 Our SpigotMC page is located @ [SpigotMC](https://www.spigotmc.org/resources/vouchers.13654/)
 
 ## Bugs / Issues
-Have an issue or bug? Please visit the Discord above or go to the [issues tab](https://github.com/Crazy-Crew/Vouchers/issues) to submit an issue and we will try to work as quickly as we can to get to your submission!
+Have an issue or bug? Please visit the Discord above or go to the [issues tab](https://github.com/Crazy-Crew/CrazyVouchers/issues) to submit an issue and we will try to work as quickly as we can to get to your submission!
 
 ### Other Resources by BadBones69
 
  - [CrazyEnchantments](https://www.spigotmc.org/resources/crazy-enchantments.16470/)
- - [CrazyCrates](https://www.spigotmc.org/resources/crazy-crates.17599/)
+ - [CrazyCrates](https://modrinth.com/plugin/crazycrates)
  - [CrazyEnvoys](https://www.spigotmc.org/resources/crazy-envoy.32870/)
 
  ## Maintenance Mode
