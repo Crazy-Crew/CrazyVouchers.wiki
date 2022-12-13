@@ -13,8 +13,8 @@ Have an issue or bug? Please visit the Discord above or go to the [issues tab](h
 
 ### Other Resources by BadBones69
 
- - [CrazyEnchantments](https://www.spigotmc.org/resources/crazy-enchantments.16470/)
  - [CrazyCrates](https://modrinth.com/plugin/crazycrates)
+ - [CrazyEnchantments](https://www.spigotmc.org/resources/crazy-enchantments.16470/)
  - [CrazyEnvoys](https://www.spigotmc.org/resources/crazy-envoy.32870/)
 
  ## Maintenance Mode
