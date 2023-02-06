@@ -15,10 +15,9 @@ Have an issue or bug? Please visit the Discord above or go to the [issues tab](h
 ### Other Resources by BadBones69
 
  - [CrazyCrates](https://modrinth.com/plugin/crazycrates)
- - [CrazyEnchantments](https://www.spigotmc.org/resources/crazy-enchantments.16470/)
- - [CrazyEnvoys](https://www.spigotmc.org/resources/crazy-envoy.32870/)
+ - [CrazyEnchantments](https://modrinth.com/plugin/crazyenchantments)
+ - [CrazyAuctions](https://modrinth.com/plugin/crazyauctions)
 
  ## Maintenance Mode
  - [BlockParticles](https://www.spigotmc.org/resources/block-particles.13877/)
  - [EpicSellChest](https://www.spigotmc.org/resources/epic-sell-chest.48597/)
- - [CrazyAuctions](https://www.spigotmc.org/resources/crazy-auctions.25219/)
