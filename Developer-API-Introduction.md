@@ -30,7 +30,7 @@ repositories {
 
 ```gradle
 dependencies {
-    compileOnly "com.badbones69.crazycrates:crazyvouchers:2.9.13"
+    compileOnly "com.badbones69.crazycrates:crazyvouchers-api:2.9.14"
 }
 ```
 </details>
@@ -49,7 +49,7 @@ repositories {
 
 ```gradle
 dependencies {
-    compileOnly("com.badbones69.crazyvouchers", "crazyvouchers", "2.9.13")
+    compileOnly("com.badbones69.crazyvouchers", "crazyvouchers-api", "2.9.14")
 }
 ```
 </details>
@@ -62,7 +62,7 @@ dependencies {
 
 ```xml
 <repository>
-  <id>crazycrew-repo-releases</id>
+  <id>crazycrew-releases</id>
   <url>https://repo.crazycrew.us/releases</url>
 </repository>
 ```
@@ -70,8 +70,8 @@ dependencies {
 ```xml
 <dependency>
   <groupId>com.badbones69.crazyvouchers</groupId>
-  <artifactId>crazyvouchers</artifactId>
-  <version>2.9.13</version>
+  <artifactId>crazyvouchers-api</artifactId>
+  <version>2.9.14</version>
  </dependency>
 ```
 </details>
