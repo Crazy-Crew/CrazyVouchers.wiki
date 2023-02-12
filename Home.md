@@ -17,6 +17,7 @@ Have an issue or bug? Please visit the Discord above or go to the [issues tab](h
  - [CrazyCrates](https://modrinth.com/plugin/crazycrates)
  - [CrazyEnchantments](https://modrinth.com/plugin/crazyenchantments)
  - [CrazyAuctions](https://modrinth.com/plugin/crazyauctions)
+ - [CrazyEnvoys](https://modrinth.com/plugin/crazyenvoys)
 
  ## Maintenance Mode
  - [BlockParticles](https://www.spigotmc.org/resources/block-particles.13877/)
