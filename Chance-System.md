@@ -18,5 +18,3 @@ Layout: `- '<Chance> <Command goes after>'`
 `- '5 eco give %Player% 1000000'`
 
 Each prize has it's own tickets(chance) of being picked out of the big bukkit of tickets.
-
-(PS: I know I used bukkit instead of bucket)
